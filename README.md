@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة javalang للغة APL
 
 مكتبة javalang للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `javalang`.
